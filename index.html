@@ -12,17 +12,17 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --plum:      #4A2040;
-      --plum-lt:   #6B3560;
-      --cauldron:  #2A1828;
+      --plum:      #5C3D28;
+      --plum-lt:   #7A5438;
+      --cauldron:  #2E2218;
       --gold:      #D4A843;
       --gold-lt:   #E8C46A;
       --amber:     #C88830;
-      --cream:     #FDF9F3;
-      --warm:      #F5EEE4;
+      --cream:     #FBF7F1;
+      --warm:      #F2EBE0;
       --white:     #FFFFFF;
       --mid:       #8A7E72;
-      --dark:      #1A1418;
+      --dark:      #2A2218;
     }
 
     html { scroll-behavior: smooth; }
@@ -98,7 +98,9 @@
       justify-content: center;
       text-align: center;
       padding: 120px 5% 80px;
-      background: var(--cauldron);
+      background:
+        linear-gradient(160deg, rgba(46,34,24,0.88), rgba(42,34,24,0.82)),
+        url('https://images.pexels.com/photos/3957500/pexels-photo-3957500.jpeg?auto=compress&cs=tinysrgb&w=1400&h=900&fit=crop') center/cover no-repeat;
       position: relative;
       overflow: hidden;
     }
@@ -108,28 +110,8 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse at 40% 30%, rgba(74,32,64,0.3) 0%, transparent 50%),
-        radial-gradient(ellipse at 60% 70%, rgba(212,168,67,0.1) 0%, transparent 45%);
-    }
-
-    /* Steam/bubble effect */
-    .bubble {
-      position: absolute;
-      border-radius: 50%;
-      border: 1px solid rgba(212,168,67,0.08);
-      animation: rise 8s ease-in infinite;
-    }
-
-    .b1 { width: 40px; height: 40px; left: 15%; bottom: -40px; animation-delay: 0s; }
-    .b2 { width: 25px; height: 25px; left: 35%; bottom: -25px; animation-delay: 2s; }
-    .b3 { width: 55px; height: 55px; left: 55%; bottom: -55px; animation-delay: 4s; }
-    .b4 { width: 30px; height: 30px; left: 75%; bottom: -30px; animation-delay: 1s; }
-    .b5 { width: 45px; height: 45px; left: 25%; bottom: -45px; animation-delay: 5s; }
-    .b6 { width: 20px; height: 20px; left: 65%; bottom: -20px; animation-delay: 3s; }
-
-    @keyframes rise {
-      0% { transform: translateY(0) scale(1); opacity: 0.6; }
-      100% { transform: translateY(-100vh) scale(0.5); opacity: 0; }
+        radial-gradient(ellipse at 40% 30%, rgba(212,168,67,0.12) 0%, transparent 50%),
+        radial-gradient(ellipse at 60% 70%, rgba(92,61,40,0.15) 0%, transparent 45%);
     }
 
     .hero-inner {
@@ -301,7 +283,14 @@
     .flavor-card.featured .flavor-name { color: var(--white); }
     .flavor-card.featured .flavor-desc { color: rgba(255,255,255,0.5); }
 
-    .flavor-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .flavor-icon {
+      width: 100%;
+      height: 120px;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      background-size: cover;
+      background-position: center;
+    }
 
     .flavor-name {
       font-family: 'Crimson Pro', serif;
@@ -333,7 +322,7 @@
 
     /* ── STORY ── */
     .story {
-      background: var(--plum);
+      background: var(--cauldron);
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 5rem;
@@ -348,8 +337,8 @@
       width: 100%;
       aspect-ratio: 4/5;
       background:
-        linear-gradient(160deg, rgba(74,32,64,0.4), rgba(42,24,40,0.3)),
-        url('https://images.pexels.com/photos/2286776/pexels-photo-2286776.jpeg?auto=compress&cs=tinysrgb&w=700&h=900&fit=crop') center/cover no-repeat;
+        linear-gradient(160deg, rgba(46,34,24,0.25), rgba(42,34,24,0.2)),
+        url('https://images.pexels.com/photos/5903446/pexels-photo-5903446.jpeg?auto=compress&cs=tinysrgb&w=700&h=900&fit=crop') center/cover no-repeat;
       border-radius: 14px;
     }
 
@@ -365,7 +354,7 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      border: 3px solid var(--plum);
+      border: 3px solid var(--cauldron);
     }
 
     .story-badge-icon { font-size: 1.5rem; }
@@ -433,7 +422,10 @@
     }
 
     /* ── HOW IT WORKS ── */
-    .how { background: var(--cream); }
+    .how {
+      background:
+        linear-gradient(180deg, var(--cream) 0%, rgba(242,235,224,0.95) 100%);
+    }
 
     .how-header { text-align: center; margin-bottom: 3rem; }
     .how-header .sub { margin: 1rem auto 0; }
@@ -512,7 +504,9 @@
 
     /* ── CLASSES ── */
     .classes {
-      background: var(--cauldron);
+      background:
+        linear-gradient(135deg, rgba(46,34,24,0.9), rgba(42,34,24,0.85)),
+        url('https://images.pexels.com/photos/6317901/pexels-photo-6317901.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop') center/cover no-repeat;
       text-align: center;
       padding: 5rem 5%;
     }
@@ -531,7 +525,9 @@
 
     /* ── ORDER CTA ── */
     .order-cta {
-      background: var(--gold);
+      background:
+        linear-gradient(135deg, rgba(212,168,67,0.92), rgba(200,136,48,0.88)),
+        url('https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop') center/cover no-repeat;
       text-align: center;
       padding: 5rem 5%;
     }
@@ -807,17 +803,10 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="bubble b1"></div>
-    <div class="bubble b2"></div>
-    <div class="bubble b3"></div>
-    <div class="bubble b4"></div>
-    <div class="bubble b5"></div>
-    <div class="bubble b6"></div>
-
     <div class="hero-inner">
       <p class="hero-shakespeare">"Fire burn and cauldron bubble.<br />In the cauldron boil and bake."</p>
       <h1>Cauldron<br /><span class="gold">Bagels.</span></h1>
-      <p class="hero-tagline">Handmade sourdough bagels from Southwest Minneapolis. Boiled and baked the real way — tangy, chewy, and worth waking up for. Pre-order for weekend porch pickup.</p>
+      <p class="hero-tagline">Handmade sourdough bagels from our kitchen to your porch. Boiled and baked the real way — tangy, chewy, and worth waking up for. Pre-order for weekend pickup in Southwest Minneapolis.</p>
       <div class="hero-actions">
         <a href="https://www.cauldronbagels.com/" target="_blank" class="btn-gold">Order This Week</a>
         <a href="#flavors" class="btn-ghost">See Flavors</a>
@@ -844,45 +833,45 @@
     </div>
     <div class="flavors-grid">
       <div class="flavor-card">
-        <div class="flavor-icon">🥯</div>
+        <div class="flavor-icon" style="background-image: url('https://images.pexels.com/photos/3957500/pexels-photo-3957500.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop');"></div>
         <div class="flavor-name">Plain</div>
         <div class="flavor-desc">The purist's choice. Tangy sourdough, crispy crust, chewy inside.</div>
       </div>
       <div class="flavor-card">
-        <div class="flavor-icon">🧂</div>
+        <div class="flavor-icon" style="background-image: url('https://images.pexels.com/photos/3957501/pexels-photo-3957501.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop');"></div>
         <div class="flavor-name">Sea Salt</div>
         <div class="flavor-desc">Coarse sea salt on a golden crust. Simple and perfect.</div>
       </div>
       <div class="flavor-card">
-        <div class="flavor-icon">🌑</div>
+        <div class="flavor-icon" style="background-image: url('https://images.pexels.com/photos/205961/pexels-photo-205961.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop');"></div>
         <div class="flavor-name">Poppy</div>
         <div class="flavor-desc">Classic poppy seed coating. Nutty and slightly sweet.</div>
       </div>
       <div class="flavor-card">
-        <div class="flavor-icon">🌿</div>
+        <div class="flavor-icon" style="background-image: url('https://images.pexels.com/photos/105861/pexels-photo-105861.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop');"></div>
         <div class="flavor-name">Sesame</div>
         <div class="flavor-desc">Toasted sesame seeds all around. Rich and aromatic.</div>
       </div>
       <div class="flavor-card featured">
-        <div class="flavor-icon">✨</div>
+        <div class="flavor-icon" style="background-image: url('https://images.pexels.com/photos/1287278/pexels-photo-1287278.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop');"></div>
         <div class="flavor-name">Everything</div>
         <div class="flavor-desc">Sesame, poppy, garlic, onion, salt. The one everyone wants.</div>
         <div class="flavor-tag">Most Popular</div>
       </div>
       <div class="flavor-card featured">
-        <div class="flavor-icon">🧀</div>
+        <div class="flavor-icon" style="background-image: url('https://images.pexels.com/photos/4267969/pexels-photo-4267969.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop');"></div>
         <div class="flavor-name">Cacio e Pepe</div>
         <div class="flavor-desc">Pecorino and black pepper. Italian meets New York.</div>
         <div class="flavor-tag">House Original</div>
       </div>
       <div class="flavor-card featured">
-        <div class="flavor-icon">🍊</div>
+        <div class="flavor-icon" style="background-image: url('https://images.pexels.com/photos/7541727/pexels-photo-7541727.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop');"></div>
         <div class="flavor-name">Cardamom Orange</div>
         <div class="flavor-desc">Inspired by Swedish cardamom buns. Warm, citrusy, unexpected.</div>
         <div class="flavor-tag">House Original</div>
       </div>
       <div class="flavor-card">
-        <div class="flavor-icon">🔮</div>
+        <div class="flavor-icon" style="background-image: url('https://images.pexels.com/photos/9095/pexels-photo-9095.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop');"></div>
         <div class="flavor-name">+ Seasonal</div>
         <div class="flavor-desc">New flavors drop throughout the year. Follow us for the latest.</div>
       </div>
